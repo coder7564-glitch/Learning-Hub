@@ -171,7 +171,12 @@ npm start
 | `POSTGRES_PASSWORD` | Database password |
 | `GOOGLE_CLIENT_ID` | Google OAuth2 Client ID |
 | `GOOGLE_CLIENT_SECRET` | Google OAuth2 Client Secret |
+| `ALLOWED_HOSTS` | Comma-separated list of allowed Django hostnames |
+| `CORS_ALLOWED_ORIGINS` | Comma-separated list of allowed frontend origins for CORS |
+| `GOOGLE_DRIVE_API_KEY` | Google Drive API key for video content management |
 | `REACT_APP_API_URL` | Backend API URL |
+
+> Copy `.env.example` to `.env` for local development and never commit real credentials or secret keys (`.env` is gitignored).
 
 ## License
 
