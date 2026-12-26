@@ -176,6 +176,8 @@ npm start
 | `GOOGLE_DRIVE_API_KEY` | Google Drive API key for video content management |
 | `REACT_APP_API_URL` | Backend API URL |
 
+> Copy `.env.example` to `.env` for local development and never commit real credentials or secret keys (`.env` is gitignored).
+
 ## License
 
 MIT License
